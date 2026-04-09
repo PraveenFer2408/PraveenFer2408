@@ -1,6 +1,6 @@
-# Hi there, I'm Praveen Theekshana Fernando 👋
+# Hi there, I'm Praveen Theekshana Fernando 
 
-## 🚀 About Me
+##  About Me
 
 I'm a **Business Information Systems undergraduate** in my final year at the **University of Sri Jayewardenepura**, currently gaining hands-on industry experience as an **ERP Technical & DevOps Intern** at **Novitech Global Pvt Ltd**.
 
